@@ -1,0 +1,41 @@
+        #navbar{
+            width: 100%;
+            height: 80px;
+            background-color: rgb(67, 6, 103);
+
+        }
+        
+        #fsection{
+            width: 100%;
+            height: 900px;
+            background-color: rgb(188, 181, 44);
+            background-image:url(https://image.volkskrant.nl/218046577/width/2480/minions-the-rise-of-gru) ;
+            background-repeat:no-repeat ;
+            background-size: cover;
+        }
+        #logo
+    { height:80px ;}
+        #navlink{
+            display: inline;
+            color: aliceblue;
+            font-size: 26px;
+
+            margin-right: 30px;
+            padding-top: 30px;
+        }
+        
+        
+        div{
+            width: 600px;
+            height:350px;
+            background-color: rgb(109, 107, 107);
+        }
+        img{
+            height: 350px;
+            float: left;
+        }
+        body{
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBY70Tbvm7asm06CGKtM8TZtBop4aD12jxkQ&s");
+            background-repeat:no-repeat ;
+            background-size: cover;
+        }
